@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.env
+
+# Database
+data/users.db
+
+# Trained model (optional - model can be regenerated)
+model/psoriasis_model.pkl
+
+# Generated reports
+*.pdf
+*.csv
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
